@@ -99,5 +99,5 @@ If you discover a security vulnerability within Bagde School Manager, please sen
 - Library Resources/Study Materials Upload for Students
 
 ### **Contact [Bagde Enterprises]**
-- Email : demo@bagdeenterprises.in
-- Phone : +91 98765 43210
+- Email : ranjeet@bagdeenterprises.in
+- Phone : +91 81205 88460
