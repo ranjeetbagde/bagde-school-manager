@@ -27,7 +27,7 @@
     }
 
     @page {
-        size: auto;   /* auto is the initial value */
+        size: A4 portrait;   /* A4 report sheet */
         margin: 0;  /* this affects the margin in the printer settings */
     }
 
@@ -39,10 +39,29 @@
     body {
         margin: 0 10mm; /* margin you want for the content */
     }
+
+    /* Print: body margins already give 10mm sides, so the sheet
+       must not add its own A4 width/padding again. */
+    .container {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+    }
 }
 
 td {
     text-align: center;
+}
+
+/* A4 report sheet (screen): portrait A4, 210mm wide, centred.
+   Comes last so it wins over the responsive widths above. */
+.container {
+    width: 210mm;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 10mm;
+    box-sizing: border-box;
+    background: #fff;
 }
 
 table.td-left td{
