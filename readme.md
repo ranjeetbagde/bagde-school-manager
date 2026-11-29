@@ -2,6 +2,23 @@
 
 **Bagde School Manager (BSM)** is developed for educational institutions like schools and colleges, built on Laravel 12
 
+**SCREENSHOTS**
+
+**Login**
+![Login](screenshots/login.png)
+
+**Dashboard**
+![Dashboard](screenshots/dashboard.png)
+
+**Students**
+![Students](screenshots/students.png)
+
+**System Settings**
+![System Settings](screenshots/settings.png)
+
+**Marksheet (Report Sheet)**
+![Marksheet](screenshots/marksheet.png)
+
 <hr />
 
 There are 7 types of user accounts. They include:
